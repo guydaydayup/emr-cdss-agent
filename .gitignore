@@ -1,0 +1,51 @@
+# 依赖
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 环境配置
+.env
+.env.local
+.env.*.local
+
+# 数据文件
+data/uploads/*
+data/chroma_db/*
+!data/uploads/.gitkeep
+!data/chroma_db/.gitkeep
+
+# 日志
+logs/
+*.log
+
+# 模型文件
+models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/

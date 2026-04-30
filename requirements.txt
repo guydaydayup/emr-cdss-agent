@@ -1,0 +1,36 @@
+# ============================================================
+# Python 依赖清单
+# ============================================================
+# 电子病历结构化与临床辅助决策 Agent 系统
+
+# Web 框架
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# 数据模型
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# LLM 框架
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+langgraph>=0.0.30
+openai>=1.6.0
+
+# OCR
+paddleocr>=2.7.0
+paddlepaddle>=2.5.0
+Pillow>=10.1.0
+
+# 向量数据库 & Embedding
+chromadb>=0.4.22
+sentence-transformers>=2.2.0
+
+# 工具
+aiofiles>=23.2.1
+httpx>=0.25.0
+loguru>=0.7.2
+tenacity>=8.2.0
+pdf2image>=1.16.0
